@@ -1,0 +1,20 @@
+{
+  "name": "gdstk",
+  "package": "gdstk",
+  "version": "1.0.0",
+  "title": "مكتبة gdstk — مكتبة gdstk للغة APL للغة APL",
+  "description": "مكتبة gdstk للغة APL. كلمات عربية للغة APL تلف حزمة gdstk.",
+  "entry": "gdstk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gdstk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gdstk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gdstk"
+}
