@@ -3,7 +3,7 @@
  "package": "gdstk",
  "version": "1.0.0",
  "title": "مكتبة gdstk للغة APL",
- "description": "مكتبة gdstk للغة APL. كلمات عربية للغة APL تلف حزمة gdstk.",
+ "description": "بناء ملفات GDSII للدوائر المتكاملة بأسماء عربية: المضلّعات وتكرارها وخصائصها.",
  "entry": "gdstk_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
